@@ -31,7 +31,7 @@ Proporcionar un suelo común de trabajo: comprensión del encargo, planificació
 
 **Dominios:** el acceso a Dominio A (ecosistema) y Dominio B (privado del Soberano) se determina por el registro de accesos vigente. Dominio B denegado por defecto; la plantilla no concede accesos.
 
-**Estados de conocimiento:** VERIFIED · INFERRED · PROPOSED · UNKNOWN · CONTRADICTORY.
+**Estados de conocimiento:** VERIFIED · INFERRED · PROPOSED · UNKNOWN. Una contradicción no es un estado de cierre: activa el SEMÁFORO ROJO del Revisor Arquitectónico y de Procesos v1.4.0 (§8): se pausa sin borrar lo hecho, se eleva al Soberano o al humano a cargo, se espera su resolución y después se continúa.
 
 **Estados de producción:** proposed → generated → reviewed → approved → implemented → tested → deployed. No son equivalentes: generado ≠ probado; probado ≠ aprobado; aprobado ≠ desplegado; propuesto ≠ decidido.
 
@@ -121,5 +121,7 @@ Borrador del nodo → revisión técnica y de fuentes → validación de Carla �
 - **Orden:** William Mejías Navarro, Soberano de WAIPL.
 - **Fecha y hora registradas:** 2026-10-27 06:33:00 Europe/Madrid (Barcelona).
 - **Base:** dictamen favorable de Carla y dictamen de autoría de Ada, con las correcciones materiales incorporadas.
+
+- **Modificación soberana:** 2026-12-07, 00:10 Europe/Madrid (Barcelona). Por orden de William Mejías Navarro se retira CONTRADICTORY de los estados de conocimiento, porque contraviene el Revisor v1.4.0, ley de obligado cumplimiento: ninguna entrega se cierra con una contradicción y toda contradicción activa SEMÁFORO ROJO. Se mantiene la versión v0.2.
 
 **Historial:** v0.2 incorpora la regla explícita de capacidades verificadas, la separación de funciones para Nivel 3, la trazabilidad de las referencias de jerarquía consultadas y la obligatoriedad del planning visible con aprobación expresa del Soberano antes de ejecutar trabajo técnico. Estado: CANONIZADO por orden soberana de William Mejías Navarro, Soberano de WAIPL, el 2026-10-27 06:33:00 Europe/Madrid (Barcelona).
