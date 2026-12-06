@@ -32,7 +32,7 @@ Qué fuente autorizada del Dominio A respalda lo escrito arriba. Si no hay fuent
 
 ## Estado
 
-Uno de los ocho de la sección 8. Sale en `Borrador`.
+Uno de los nueve de la sección 8. Sale en `Borrador`.
 
 | Estado | Qué significa |
 |---|---|
@@ -43,8 +43,9 @@ Uno de los ocho de la sección 8. Sale en `Borrador`.
 | Pendiente de decisión | Parado. Hace falta una persona. |
 | Bloqueado | Aislado. Hash distinto, corrupción o sin pruebas. |
 | Rechazado | No cumple el ADN. |
+| Archivado | Proceso ya finiquitado: se archiva y no requiere más acción. |
 | Eliminado lógicamente | Excluido de los índices activos del RAG, conservando su registro inmutable. |
 
-La sección 4.1 nombra también «Archivado». La sección 8 no. No se usa hasta que se determine cuál prevalece.
+«Archivado» se incorporó a la sección 8 por modificación soberana del 7-12-2026; ya coincide con la sección 4.1.
 
 Pasar a `Aprobado` no es de este archivo. La sección 5.3 pide confirmación del Soberano o de Carla.
